@@ -72,6 +72,7 @@ python aida_web.py
 ```
 
 
+<img width="426" height="916" alt="image" src="https://github.com/user-attachments/assets/0c9f1704-e3e0-4720-9d19-163fa7a1f469" />
 
 ## 3. Android Cihaz Hazırlığı ve Fully Kiosk Browser
 
