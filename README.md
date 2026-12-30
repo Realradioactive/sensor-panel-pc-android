@@ -2,7 +2,8 @@
 <img width="1881" height="916" alt="image" src="https://github.com/user-attachments/assets/14881b34-6f0d-4814-be5d-4dbb6a15406f" />
 <img width="1881" height="914" alt="image" src="https://github.com/user-attachments/assets/94e96681-8b4b-4564-9ff2-e6077319eeae" />
 <img width="1879" height="907" alt="image" src="https://github.com/user-attachments/assets/2e97caf0-bf41-49cf-b19d-7db2665559ae" />
-![Uploading image.png…]()
+<img width="1868" height="907" alt="image" src="https://github.com/user-attachments/assets/2458bfee-d5a1-422e-bf9e-13625eb99e60" />
+
 
 ```markdown
 # AIDA64 Web Panel & Android Kiosk Otomasyonu
