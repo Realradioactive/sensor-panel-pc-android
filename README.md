@@ -77,7 +77,7 @@ python aida_web.py
 ```
 
 
-<img width="426" height="916" alt="image" src="https://github.com/user-attachments/assets/0c9f1704-e3e0-4720-9d19-163fa7a1f469" />
+
 
 ## 3. Android Cihaz Hazırlığı ve Fully Kiosk Browser
 
@@ -114,7 +114,7 @@ python aida_web.py
 * Aksi hâlde pil `<= %30` VE güç bağlı değil ise: `GET http://<PRIZ_IP>/rpc/Switch.Set?id=0&on=true`
 
 
-
+<img width="426" height="916" alt="image" src="https://github.com/user-attachments/assets/0c9f1704-e3e0-4720-9d19-163fa7a1f469" />
 ## 5. Akıllı Priz Ayarları ve Emniyet Ağı
 
 * **Başlangıç durumu:** Elektrik kesintisi sonrası çıkışın kapalı kalmaması için `initial_state` değerini `on` (veya ihtiyacınıza göre `restore_last`) ayarlayın.
