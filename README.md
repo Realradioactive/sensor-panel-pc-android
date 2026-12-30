@@ -1,4 +1,5 @@
-Aşağıda GitHub reposuna doğrudan `README.md` olarak koyabileceğin, kişisel IP adresleri, Webhook kimlikleri ve cihaz/hesap detayları arındırılmış tam kurulum ve kullanım dokümanı yer alıyor.
+
+<img width="1881" height="916" alt="image" src="https://github.com/user-attachments/assets/14881b34-6f0d-4814-be5d-4dbb6a15406f" />
 
 ```markdown
 # AIDA64 Web Panel & Android Kiosk Otomasyonu
